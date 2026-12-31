@@ -82,7 +82,7 @@ jobs:
           from PIL import Image
           from pathlib import Path
 
-          source = Path("launcher-icon.png")
+          source = Path("black-panther-app-icon.png")
           if not source.exists():
               raise SystemExit("Official launcher icon not found")
 
